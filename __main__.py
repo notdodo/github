@@ -1,6 +1,6 @@
 """Pulumi project to manage `notdodo` public repositories"""
 
-from notdodo_github import GitIgnore, License, PublicRepository
+from notdodo_github import License, PublicRepository
 
 PublicRepository(
     name="github",
@@ -123,23 +123,6 @@ PublicRepository(
         "pentest",
         "redteam-tools",
         "scanner",
-    ],
-)
-
-PublicRepository(
-    name="bingokta",
-    description="Bingo with Okta, but in Colombia",
-    enabled_github_actions=[
-        "actions-rust-lang/setup-rust-toolchain@*",
-        "mlugg/setup-zig@*",
-        "swatinem/rust-cache@*",
-    ],
-    gitignore_template=GitIgnore.RUST,
-    license_template=License.GPL_3,
-    topics=[
-        "2fa",
-        "okta",
-        "rust",
     ],
 )
 

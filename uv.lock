@@ -170,7 +170,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "pulumi", specifier = ">=3.264.0" },
+    { name = "pulumi", specifier = ">=3.272.0" },
     { name = "pulumi-github", specifier = ">=6.15.0" },
 ]
 
