@@ -62,6 +62,7 @@ class PublicRepository(pulumi.ComponentResource):
             self.resource_name,
             name=name,
             allow_merge_commit=False,
+            allow_rebase_merge=False,
             allow_squash_merge=True,
             allow_update_branch=True,
             auto_init=True,

@@ -5,9 +5,6 @@ from notdodo_github import License, PublicRepository
 PublicRepository(
     name="github",
     description="Manage notdodo public repositories.",
-    enabled_github_actions=[
-        "snok/install-poetry@*",
-    ],
     oidc_claims=[
         "repo",
         "context",
@@ -28,8 +25,8 @@ PublicRepository(
     enabled_github_actions=[
         "actions-rust-lang/setup-rust-toolchain@*",
         "mlugg/setup-zig@*",
-        "snok/install-poetry@*",
         "swatinem/rust-cache@*",
+        "taiki-e/install-action@*",
     ],
     oidc_claims=[
         "repo",
@@ -50,9 +47,6 @@ PublicRepository(
     name="github-actions",
     description="Collection of custom GHA and reusable workflows.",
     enabled_github_actions=[
-        "aquasecurity/setup-trivy@*",
-        "aquasecurity/trivy-action@*",
-        "snok/install-poetry@*",
         "tj-actions/changed-files@*",
     ],
     topics=[
@@ -82,7 +76,6 @@ PublicRepository(
         "neo4j",
         "redteaming",
     ],
-    enabled_github_actions=["securego/gosec@*", "golangci/golangci-lint-action@*"],
 )
 
 
@@ -101,9 +94,6 @@ PublicRepository(
 PublicRepository(
     name="sparktrail",
     description="Query AWS CloudTrail using Spark (python) to perform analysis",
-    enabled_github_actions=[
-        "snok/install-poetry@*",
-    ],
     license_template=License.GPL_3,
     topics=[
         "aws",
@@ -130,12 +120,6 @@ PublicRepository(
     name="IAMme-IAMme",
     description="IAMme is a tool designed to visualize the connections between entities within an Okta tenant",
     license_template=License.GPL_3,
-    enabled_github_actions=[
-        "aquasecurity/setup-trivy@*",
-        "aquasecurity/trivy-action@*",
-        "golangci/golangci-lint-action@*",
-        "securego/gosec@*",
-    ],
     topics=[
         "graph",
         "iam",
@@ -147,10 +131,6 @@ PublicRepository(
     name="goflat",
     description="Flatten complex JSON structures to a one-dimensional map (JSON key/value).",
     license_template=License.GPL_3,
-    enabled_github_actions=[
-        "golangci/golangci-lint-action@*",
-        "securego/gosec@*",
-    ],
     topics=[
         "flattener",
         "json",
@@ -161,9 +141,6 @@ PublicRepository(
 PublicRepository(
     name="proxmox",
     description="Manage my ProxmoxVE node",
-    enabled_github_actions=[
-        "snok/install-poetry@*",
-    ],
     oidc_claims=[
         "repo",
         "context",
